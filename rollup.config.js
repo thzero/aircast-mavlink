@@ -6,10 +6,13 @@ import { glob } from 'glob';
 
 // Get all dialect entry points
 const dialectEntries = glob.sync('src/generated/dialects/*/index.ts').reduce((acc, file) => {
-  const dialectName = file.split('/')[3]; // Extract dialect name from path
+  let dialectName = file.split('/')[3]; // Extract dialect name from path
+  if (dialectName === undefined)
+    dialectName = file.split('\\')[3]; // Extract dialect name from path
   acc[`dialects/${dialectName}/index`] = file;
   return acc;
 }, {});
+console.log(dialectEntries);
 
 export default [
   // Individual dialect bundles
