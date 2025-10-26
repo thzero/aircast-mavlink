@@ -47,6 +47,11 @@
       "types": "./dist/dialects/python_array_test/index.d.ts",
       "import": "./dist/dialects/python_array_test/index.js",
       "require": "./dist/dialects/python_array_test/index.js"
+    },
+    "./dialects/rocket": {
+      "types": "./dist/dialects/rocket/index.d.ts",
+      "import": "./dist/dialects/rocket/index.js",
+      "require": "./dist/dialects/rocket/index.js"
     }
   },
   "bin": {
