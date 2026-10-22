@@ -160,6 +160,6 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "@aircast-one/mavlink": "^3.0.0"
+    "@aircast-one/mavlink": "^3.1.0"
   }
 }
